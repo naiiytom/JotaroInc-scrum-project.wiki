@@ -16,6 +16,8 @@ open a browser to go to [http://10.199.66.227/SoftEn2020/Sec01/Jotaro%20Inc/](ht
 เว็บไซต์จะนำท่านไปที่หน้าแบบฟอร์มแจ้งซ่อม
 กรุณาระบุรายละเอียดแจ้งซ่อม
 รหัสอุปกรณ์,สาเหตุแจ้งซ่อม,รูปภาพประกอบอาการเสียของอุปกรณ์
+![homepage](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%A1.png)
+
 ***จำเป็นต้องระบุให้ครบ***
 ### #ขั้นที่ 5 
 ตรวจสอบสถานะการแจ้งซ่อมที่หน้า Device List
