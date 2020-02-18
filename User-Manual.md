@@ -21,3 +21,4 @@ open a browser to go to [http://10.199.66.227/SoftEn2020/Sec01/Jotaro%20Inc/](ht
 ***จำเป็นต้องระบุให้ครบ***
 ### #ขั้นที่ 5 
 ตรวจสอบสถานะการแจ้งซ่อมที่หน้า Device List
+![homepage](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0.png)
