@@ -8,6 +8,8 @@ open a browser to go to [http://10.199.66.227/SoftEn2020/Sec01/Jotaro%20Inc/](ht
 จำเป็นต้องเชื่อมต่อกับ KKU VPN
 ### #ขั้นที่ 2
 เปิดบราวเซอร์ไปที่เว็บไซต์ http://10.199.66.227/SoftEn2020/Sec01/Jotaro%20Inc/devicelist.php
+แล้วจะได้หน้านี้
+![homepage](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/01.png)
 ### #ขั้นที่ 3
 เมื่อต้องการส่งรายการครุภัณฑ์แจ้งซ่อม กดแจ้งซ่อมที่ปุ่มแจ้งซ่อมด้านหลังรายการอุปกรณ์
 ### #ขั้นที่ 4 
