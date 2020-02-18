@@ -6,6 +6,7 @@ open a browser to go to [http://10.199.66.227/SoftEn2020/Sec01/Jotaro%20Inc/](ht
 # To add a list requested for reparation
 ### # ขั้นที่ 1 
 จำเป็นต้องเชื่อมต่อกับ KKU VPN
+ดูวิธีการเชื่อม vpn kku https://vpn-portal.kku.ac.th/
 ### #ขั้นที่ 2
 เปิดบราวเซอร์ไปที่เว็บไซต์ http://10.199.66.227/SoftEn2020/Sec01/Jotaro%20Inc/devicelist.php
 แล้วจะได้หน้านี้
