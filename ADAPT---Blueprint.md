@@ -1,0 +1,7 @@
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225226.jpg)
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225230.jpg)
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225257.jpg)
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225304.jpg)
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225315.jpg)
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225317.jpg)
+![](https://github.com/naiiytom/JotaroInc-scrum-project/blob/production/wiki/ADAPT/20200303_225324.jpg)
