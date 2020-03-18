@@ -5,3 +5,6 @@
 
 > See Sprint#2 ADAPT-Blueprint
 > [Click Here](https://github.com/naiiytom/JotaroInc-scrum-project/wiki/ADAPT---Blueprint)
+
+> See Sprint#3 ADAPT-Blueprint
+> [Click Here](https://github.com/naiiytom/JotaroInc-scrum-project/wiki/Sprint%233-ADAPT-Blueprint)
